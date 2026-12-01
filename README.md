@@ -2,8 +2,6 @@
 
 <a href="https://pandoria.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/hero-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/hero-light.svg" width="100%" alt="Muhamad Rifkal Agata — backend engineer building the engine behind Pandoria and KAZE"/></picture></a>
 
-<br/>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/h-work-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/h-work-light.svg" width="100%" alt="Selected work"/></picture>
 
 <a href="https://pandoria.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-pandoria-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-pandoria-light.svg" width="49%" alt="Pandoria — streaming home for anime, film, drama and novels"/></picture></a>

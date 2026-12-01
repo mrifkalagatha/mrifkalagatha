@@ -39,7 +39,7 @@ def write(name, theme, content):
 def hero(t):
     c = THEMES[t]
     bars = []
-    n, x0, step = 147, 3, 8
+    n, x0, step = 148, 12, 8
     for i in range(n):
         v = abs(0.55 * math.sin(i * 0.21) + 0.3 * math.sin(i * 0.067 + 1.3) + 0.15 * math.sin(i * 0.53))
         h = 6 + 58 * v
@@ -53,20 +53,20 @@ def hero(t):
 .bar {{ fill: {c['muted']}; opacity: .55; transform-box: fill-box; transform-origin: center; animation: eq ease-in-out infinite; }}
 @keyframes eq {{ 0%,100% {{ transform: scaleY(1); }} 50% {{ transform: scaleY(.3); }} }}
 .head {{ animation: head 14s linear infinite; }}
-@keyframes head {{ from {{ transform: translateX(0); }} to {{ transform: translateX(1168px); }} }}
+@keyframes head {{ from {{ transform: translateX(0); }} to {{ transform: translateX(1176px); }} }}
 .rise {{ animation: rise 1s cubic-bezier(.2,.7,.2,1) both; }}
 @keyframes rise {{ from {{ opacity: 0; transform: translateY(14px); }} to {{ opacity: 1; transform: none; }} }}
 """
     body = f"""
 <g class="m" font-size="12" fill="{c['muted']}">
-  <text x="1" y="52">Muhamad Rifkal Agata — Portfolio</text>
-  <text x="1180" y="52" text-anchor="end"><tspan fill="{c['accent']}" class="pulse">●</tspan>  Now shipping  <tspan fill="{c['text']}">pandoria.web.id</tspan></text>
+  <text x="10" y="52">Muhamad Rifkal Agata — Portfolio</text>
+  <text x="1190" y="52" text-anchor="end"><tspan fill="{c['accent']}" class="pulse">●</tspan>  Now shipping  <tspan fill="{c['text']}">pandoria.web.id</tspan></text>
 </g>
-<line x1="1" y1="76" x2="1180" y2="76" stroke="{c['line']}"/>
+<line x1="10" y1="76" x2="1190" y2="76" stroke="{c['line']}"/>
 
 <g class="s rise" fill="{c['text']}" font-weight="700" letter-spacing="-3">
-  <text x="2" y="186" font-size="100">Muhamad Rifkal</text>
-  <text x="2" y="290" font-size="100">Agata<tspan fill="{c['accent']}">.</tspan></text>
+  <text x="11" y="186" font-size="100">Muhamad Rifkal</text>
+  <text x="11" y="290" font-size="100">Agata<tspan fill="{c['accent']}">.</tspan></text>
 </g>
 
 <g class="s rise" font-size="19" fill="{c['muted']}" style="animation-delay:.25s">
@@ -75,17 +75,17 @@ def hero(t):
   <text x="700" y="290">film, drama and novels.</text>
 </g>
 
-<line x1="1" y1="330" x2="1180" y2="330" stroke="{c['line']}"/>
+<line x1="10" y1="330" x2="1190" y2="330" stroke="{c['line']}"/>
 <g>{''.join(bars)}</g>
 <g class="head">
-  <line x1="3" y1="346" x2="3" y2="430" stroke="{c['accent']}" stroke-width="1.5"/>
+  <line x1="12" y1="346" x2="12" y2="430" stroke="{c['accent']}" stroke-width="1.5"/>
   <circle cx="1" cy="346" r="3.5" fill="{c['accent']}"/>
 </g>
-<line x1="1" y1="446" x2="1180" y2="446" stroke="{c['line']}"/>
+<line x1="10" y1="446" x2="1190" y2="446" stroke="{c['line']}"/>
 
 <g class="m" font-size="12" fill="{c['muted']}">
-  <text x="1" y="476">Backend · Systems · Product</text>
-  <text x="1180" y="476" text-anchor="end">Go / PostgreSQL / Redis / Flutter</text>
+  <text x="10" y="476">Backend · Systems · Product</text>
+  <text x="1190" y="476" text-anchor="end">Go / PostgreSQL / Redis / Flutter</text>
 </g>
 """
     return svg(1200, 500, "Muhamad Rifkal Agata — backend engineer building Pandoria and KAZE", css, body)
@@ -96,10 +96,10 @@ def header(t, num, title):
     c = THEMES[t]
     body = f"""
 <g class="m" font-size="13">
-  <text x="1" y="44" fill="{c['accent']}">{num}</text>
-  <text x="41" y="44" fill="{c['text']}">{title}</text>
+  <text x="10" y="44" fill="{c['accent']}">{num}</text>
+  <text x="50" y="44" fill="{c['text']}">{title}</text>
 </g>
-<line x1="{49 + len(title) * 10}" y1="40" x2="1180" y2="40" stroke="{c['line']}"/>
+<line x1="{58 + len(title) * 10}" y1="40" x2="1190" y2="40" stroke="{c['line']}"/>
 """
     return svg(1200, 72, title, "", body)
 
@@ -197,10 +197,10 @@ TOOLKIT = [
 
 def toolkit(t):
     c = THEMES[t]
-    col = 1179 / len(TOOLKIT)
+    col = 1180 / len(TOOLKIT)
     parts = []
     for i, (label, items) in enumerate(TOOLKIT):
-        x = 1 + i * col
+        x = 10 + i * col
         parts.append(f'<text class="m" x="{x}" y="34" font-size="11" fill="{c["muted"]}">{label}</text>')
         for j, it in enumerate(items):
             parts.append(
@@ -216,11 +216,11 @@ def toolkit(t):
 def footer(t):
     c = THEMES[t]
     body = f"""
-<line x1="1" y1="24" x2="1180" y2="24" stroke="{c['line']}"/>
+<line x1="10" y1="24" x2="1190" y2="24" stroke="{c['line']}"/>
 <g class="m" font-size="11" fill="{c['muted']}">
-  <text x="1" y="58">© 2026 Muhamad Rifkal Agata</text>
+  <text x="10" y="58">© 2026 Muhamad Rifkal Agata</text>
   <text x="600" y="58" text-anchor="middle">Designed &amp; engineered in-house</text>
-  <text x="1180" y="58" text-anchor="end"><tspan fill="{c['accent']}">→</tspan> <tspan fill="{c['text']}">pandoria.web.id</tspan></text>
+  <text x="1190" y="58" text-anchor="end"><tspan fill="{c['accent']}">→</tspan> <tspan fill="{c['text']}">pandoria.web.id</tspan></text>
 </g>
 """
     return svg(1200, 84, "footer", "", body)
