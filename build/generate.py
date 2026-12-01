@@ -5,6 +5,8 @@ Run:  python build/generate.py
 import math
 from pathlib import Path
 
+from hero import ide_hero
+
 OUT = Path(__file__).resolve().parent.parent / "assets"
 OUT.mkdir(exist_ok=True)
 
@@ -227,7 +229,7 @@ def footer(t):
 
 
 for theme in THEMES:
-    write("hero", theme, hero(theme))
+    write("hero", theme, ide_hero())
     write("h-work", theme, header(theme, "01", "Selected work"))
     write("h-toolkit", theme, header(theme, "02", "Toolkit"))
     for slug, idx, name, lines, tags, status, kind in CARDS:
