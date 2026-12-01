@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="280" viewBox="0 0 580 280" role="img" aria-label="KAZE — The official client. Watch and read everything in one place."><style>
+.s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; }
+.m { font-family: ui-monospace,'SF Mono','JetBrains Mono','Cascadia Code',Consolas,monospace; text-transform: uppercase; letter-spacing: 2px; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+.wind { stroke-dasharray: 35 65; animation: wind 2.2s linear infinite; } @keyframes wind { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }</style>
+<rect x=".5" y=".5" width="579" height="279" rx="14" fill="#ffffff05" stroke="#30363d"/>
+<g class="m" font-size="11" fill="#7d8590">
+  <text x="32" y="44">02 — App</text>
+  <text x="548" y="44" text-anchor="end">v1.0.6</text>
+</g>
+<text class="s" x="30" y="124" font-size="40" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">KAZE</text>
+<g class="s" font-size="16" fill="#7d8590">
+  <text x="32" y="164">The official client. Watch and</text>
+  <text x="32" y="188">read everything in one place.</text>
+</g>
+<line x1="32" y1="222" x2="548" y2="222" stroke="#21262d"/>
+<text class="m" x="32" y="250" font-size="11" fill="#7d8590">Flutter · Android · iOS · Web</text>
+<text class="m" x="548" y="250" font-size="11" fill="#e6edf3" text-anchor="end">Open ↗</text>
+<path d="M404.0 112 C432.8 98,461.6 126,500.0 112" fill="none" stroke="#30363d" stroke-width="2.5" stroke-linecap="round"/><path class="wind" d="M404.0 112 C432.8 98,461.6 126,500.0 112" fill="none" stroke="#e6edf3" stroke-width="2.5" stroke-linecap="round" pathLength="100" style="animation-delay:0.0s"/><path d="M392.0 142 C428.0 128,464.0 156,512.0 142" fill="none" stroke="#30363d" stroke-width="2.5" stroke-linecap="round"/><path class="wind" d="M392.0 142 C428.0 128,464.0 156,512.0 142" fill="none" stroke="#ff6b4a" stroke-width="2.5" stroke-linecap="round" pathLength="100" style="animation-delay:-0.7s"/><path d="M412.0 172 C436.0 158,460.0 186,492.0 172" fill="none" stroke="#30363d" stroke-width="2.5" stroke-linecap="round"/><path class="wind" d="M412.0 172 C436.0 158,460.0 186,492.0 172" fill="none" stroke="#e6edf3" stroke-width="2.5" stroke-linecap="round" pathLength="100" style="animation-delay:-1.4s"/>
+</svg>

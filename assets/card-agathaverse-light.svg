@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="280" viewBox="0 0 580 280" role="img" aria-label="AgathaVerse — Architecture and story of the engine behind both products."><style>
+.s { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; }
+.m { font-family: ui-monospace,'SF Mono','JetBrains Mono','Cascadia Code',Consolas,monospace; text-transform: uppercase; letter-spacing: 2px; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+</style>
+<rect x=".5" y=".5" width="579" height="279" rx="14" fill="#00000003" stroke="#d0d7de"/>
+<g class="m" font-size="11" fill="#656d76">
+  <text x="32" y="44">03 — Showcase</text>
+  <text x="548" y="44" text-anchor="end">Public</text>
+</g>
+<text class="s" x="30" y="124" font-size="40" font-weight="700" letter-spacing="-1.5" fill="#1f2328">AgathaVerse</text>
+<g class="s" font-size="16" fill="#656d76">
+  <text x="32" y="164">Architecture and story of the</text>
+  <text x="32" y="188">engine behind both products.</text>
+</g>
+<line x1="32" y1="222" x2="548" y2="222" stroke="#eaeef2"/>
+<text class="m" x="32" y="250" font-size="11" fill="#656d76">Docs · Design · Diagrams</text>
+<text class="m" x="548" y="250" font-size="11" fill="#1f2328" text-anchor="end">Open ↗</text>
+<circle cx="452" cy="142" r="52" fill="none" stroke="#d0d7de"/><ellipse cx="452" cy="142" rx="52" ry="18" fill="none" stroke="#d0d7de"/><circle cx="452" cy="142" r="7" fill="#1f2328"/><circle r="4.5" fill="#e5532d"><animateMotion dur="5s" repeatCount="indefinite" path="M400 142 A52 18 0 1 0 504 142 A52 18 0 1 0 400 142"/></circle>
+</svg>

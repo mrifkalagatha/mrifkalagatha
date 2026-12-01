@@ -1,108 +1,25 @@
 <div align="center">
 
-<a href="https://pandoria.web.id"><img src="assets/hero.svg" width="100%" alt="Muhamad Rifkal Agata — backend engineer, builder of Pandoria and KAZE"/></a>
-
-<br/><br/>
-
-<a href="https://pandoria.web.id"><img src="https://img.shields.io/badge/▶%20PANDORIA-live-00ff9c?style=for-the-badge&labelColor=0d1117" alt="Pandoria"/></a>
-&nbsp;
-<a href="https://agstudio.web.id/kaze/"><img src="https://img.shields.io/badge/📱%20KAZE-app-ff6b5b?style=for-the-badge&labelColor=0d1117" alt="KAZE"/></a>
-&nbsp;
-<a href="https://github.com/PandoriaBE"><img src="https://img.shields.io/badge/🌌%20ORG-PandoriaBE-00d4ff?style=for-the-badge&labelColor=0d1117" alt="PandoriaBE"/></a>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## ◈ &nbsp;`about.go`
-
-```go
-package me
-
-type Engineer struct {
-	Name   string
-	Builds []string
-	Focus  []string
-	Motto  string
-}
-
-var Rifkal = Engineer{
-	Name:   "Muhamad Rifkal Agata",
-	Builds: []string{"Pandoria", "KAZE", "AgathaVerse"},
-	Focus:  []string{"backend systems", "API design", "caching & performance", "mobile apps", "AI pipelines"},
-	Motto:  "ship it, measure it, make it faster",
-}
-```
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## ◈ &nbsp;Flagship
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ▶ [Pandoria](https://pandoria.web.id)
-One home for anime, film, drama &amp; novels — fast, light, mobile-first.
-
-<sub>`web` · `live`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 [KAZE](https://agstudio.web.id/kaze/)
-The official app — stream and read in one place. Android · iOS PWA · Web.
-
-<sub>`flutter` · `app`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌌 [AgathaVerse](https://github.com/PandoriaBE/AgathaVerse)
-The engine behind Pandoria &amp; KAZE — architecture and showcase.
-
-<sub>`showcase`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ [AgathaVerse-Engine](https://github.com/PandoriaBE/AgathaVerse-Engine)
-Source-available engine core — Go · PostgreSQL · Redis, contract-tested.
-
-<sub>`go` · `source-available`</sub>
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## ◈ &nbsp;Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=go,postgres,redis,docker,linux,flutter,dart,python,react,git,powershell&theme=dark&perline=11" alt="Go, PostgreSQL, Redis, Docker, Linux, Flutter, Dart, Python, React, Git, PowerShell"/>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## ◈ &nbsp;Activity
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/output/github-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/output/github-snake-dark.svg"/>
-</picture>
-</div>
+<a href="https://pandoria.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/hero-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/hero-light.svg" width="100%" alt="Muhamad Rifkal Agata — backend engineer building the engine behind Pandoria and KAZE"/></picture></a>
 
 <br/>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/h-work-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/h-work-light.svg" width="100%" alt="Selected work"/></picture>
 
-<img src="assets/footer.svg" width="100%" alt=""/>
+<a href="https://pandoria.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-pandoria-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-pandoria-light.svg" width="49%" alt="Pandoria — streaming home for anime, film, drama and novels"/></picture></a>
+<a href="https://agstudio.web.id/kaze/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-kaze-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-kaze-light.svg" width="49%" alt="KAZE — the official app"/></picture></a>
+
+<a href="https://github.com/PandoriaBE/AgathaVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-agathaverse-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-agathaverse-light.svg" width="49%" alt="AgathaVerse — architecture showcase"/></picture></a>
+<a href="https://github.com/PandoriaBE/AgathaVerse-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-engine-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/card-engine-light.svg" width="49%" alt="Engine Core — source-available Go core"/></picture></a>
+
+<br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/h-toolkit-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/h-toolkit-light.svg" width="100%" alt="Toolkit"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/toolkit-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/toolkit-light.svg" width="100%" alt="Backend: Go, Gin, GORM · Data: PostgreSQL, Redis · Client: Flutter, React · Ops: Docker, Linux, Caddy · Automation: Python, AI pipelines"/></picture>
+
+<br/>
+
+<a href="https://pandoria.web.id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/footer-dark.svg"/><img src="https://raw.githubusercontent.com/mrifkalagatha/mrifkalagatha/main/assets/footer-light.svg" width="100%" alt="© 2026 Muhamad Rifkal Agata"/></picture></a>
 
 </div>
