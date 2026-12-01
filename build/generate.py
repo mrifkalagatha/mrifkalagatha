@@ -79,7 +79,7 @@ def hero(t):
 <g>{''.join(bars)}</g>
 <g class="head">
   <line x1="12" y1="346" x2="12" y2="430" stroke="{c['accent']}" stroke-width="1.5"/>
-  <circle cx="1" cy="346" r="3.5" fill="{c['accent']}"/>
+  <circle cx="12" cy="346" r="3.5" fill="{c['accent']}"/>
 </g>
 <line x1="10" y1="446" x2="1190" y2="446" stroke="{c['line']}"/>
 
